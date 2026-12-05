@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/forge-logo.png" alt="FORGE logo" width="180"/>
+
 # 🔥 FORGE
 
 ### A Universal MCP Tool Server — 10 Typed Tools, One Connection, Full Live Visibility
